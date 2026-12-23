@@ -1,0 +1,76 @@
+table DimDate
+	lineageTag: d1000001-0000-0000-0000-000000000001
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: d1000001-0000-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d1000001-0000-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Quarter
+		dataType: string
+		lineageTag: d1000001-0000-0000-0000-000000000004
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column MonthNum
+		dataType: int64
+		formatString: 0
+		lineageTag: d1000001-0000-0000-0000-000000000005
+		summarizeBy: none
+		sourceColumn: MonthNum
+
+	column MonthName
+		dataType: string
+		lineageTag: d1000001-0000-0000-0000-000000000006
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: MonthNum
+
+	column YearMonth
+		dataType: string
+		lineageTag: d1000001-0000-0000-0000-000000000007
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	column DayOfWeek
+		dataType: string
+		lineageTag: d1000001-0000-0000-0000-000000000008
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+	column IsWeekend
+		dataType: boolean
+		lineageTag: d1000001-0000-0000-0000-000000000009
+		summarizeBy: none
+		sourceColumn: IsWeekend
+
+	partition DimDate = m
+		mode: import
+		source =
+			let
+				StartDate = #date(2024, 1, 1),
+				EndDate = #date(2025, 12, 31),
+				DayCount = Duration.Days(EndDate - StartDate) + 1,
+				DateList = List.Dates(StartDate, DayCount, #duration(1, 0, 0, 0)),
+				ToTable = Table.FromList(DateList, Splitter.SplitByNothing(), {"Date"}, null, ExtraValues.Error),
+				TypedDate = Table.TransformColumnTypes(ToTable, {{"Date", type date}}),
+				AddedYear = Table.AddColumn(TypedDate, "Year", each Date.Year([Date]), Int64.Type),
+				AddedQuarter = Table.AddColumn(AddedYear, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+				AddedMonthNum = Table.AddColumn(AddedQuarter, "MonthNum", each Date.Month([Date]), Int64.Type),
+				AddedMonthName = Table.AddColumn(AddedMonthNum, "MonthName", each Date.ToText([Date], "MMM", "en-US"), type text),
+				AddedYearMonth = Table.AddColumn(AddedMonthName, "YearMonth", each Date.ToText([Date], "yyyy-MM"), type text),
+				AddedDayOfWeek = Table.AddColumn(AddedYearMonth, "DayOfWeek", each Date.ToText([Date], "ddd", "en-US"), type text),
+				AddedIsWeekend = Table.AddColumn(AddedDayOfWeek, "IsWeekend", each Date.DayOfWeek([Date], Day.Monday) >= 5, type logical)
+			in
+				AddedIsWeekend

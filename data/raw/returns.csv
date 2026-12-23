@@ -1,0 +1,172 @@
+ReturnID,OrderLineID,ReturnReason
+RET-0001,OL-00028,Changed mind
+RET-0002,OL-00041,Changed mind
+RET-0003,OL-00093,Defective / DOA
+RET-0004,OL-00177,Wrong compatibility
+RET-0005,OL-00178,Changed mind
+RET-0006,OL-00180,Defective / DOA
+RET-0007,OL-00207,Wrong compatibility
+RET-0008,OL-00239,Defective / DOA
+RET-0009,OL-00260,Wrong compatibility
+RET-0010,OL-00265,Defective / DOA
+RET-0011,OL-00271,Shipping damage
+RET-0012,OL-00285,Changed mind
+RET-0013,OL-00291,Changed mind
+RET-0014,OL-00313,Wrong compatibility
+RET-0015,OL-00325,Changed mind
+RET-0016,OL-00330,Wrong compatibility
+RET-0017,OL-00368,Changed mind
+RET-0018,OL-00429,Changed mind
+RET-0019,OL-00467,Defective / DOA
+RET-0020,OL-00473,Changed mind
+RET-0021,OL-00522,Changed mind
+RET-0022,OL-00557,Wrong compatibility
+RET-0023,OL-00570,Shipping damage
+RET-0024,OL-00597,Changed mind
+RET-0025,OL-00635,Defective / DOA
+RET-0026,OL-00663,Wrong compatibility
+RET-0027,OL-00675,Wrong compatibility
+RET-0028,OL-00700,Shipping damage
+RET-0029,OL-00721,Changed mind
+RET-0030,OL-00727,Changed mind
+RET-0031,OL-00732,Changed mind
+RET-0032,OL-00766,Shipping damage
+RET-0033,OL-00835,Wrong compatibility
+RET-0034,OL-00839,Changed mind
+RET-0035,OL-00859,Wrong compatibility
+RET-0036,OL-00872,Defective / DOA
+RET-0037,OL-00896,Changed mind
+RET-0038,OL-00900,Changed mind
+RET-0039,OL-00928,Shipping damage
+RET-0040,OL-00932,Defective / DOA
+RET-0041,OL-00933,Wrong compatibility
+RET-0042,OL-00934,Changed mind
+RET-0043,OL-00947,Changed mind
+RET-0044,OL-00954,Changed mind
+RET-0045,OL-00957,Changed mind
+RET-0046,OL-01001,Changed mind
+RET-0047,OL-01003,Wrong compatibility
+RET-0048,OL-01007,Changed mind
+RET-0049,OL-01014,Defective / DOA
+RET-0050,OL-01057,Shipping damage
+RET-0051,OL-01076,Wrong compatibility
+RET-0052,OL-01105,Changed mind
+RET-0053,OL-01261,Changed mind
+RET-0054,OL-01288,Defective / DOA
+RET-0055,OL-01297,Defective / DOA
+RET-0056,OL-01314,Defective / DOA
+RET-0057,OL-01328,Changed mind
+RET-0058,OL-01427,Shipping damage
+RET-0059,OL-01446,Wrong compatibility
+RET-0060,OL-01474,Wrong compatibility
+RET-0061,OL-01477,Defective / DOA
+RET-0062,OL-01478,Wrong compatibility
+RET-0063,OL-01483,Changed mind
+RET-0064,OL-01497,Changed mind
+RET-0065,OL-01517,Changed mind
+RET-0066,OL-01521,Shipping damage
+RET-0067,OL-01562,Wrong compatibility
+RET-0068,OL-01592,Changed mind
+RET-0069,OL-01607,Changed mind
+RET-0070,OL-01612,Wrong compatibility
+RET-0071,OL-01621,Changed mind
+RET-0072,OL-01656,Shipping damage
+RET-0073,OL-01683,Changed mind
+RET-0074,OL-01700,Shipping damage
+RET-0075,OL-01728,Wrong compatibility
+RET-0076,OL-01745,Wrong compatibility
+RET-0077,OL-01758,Wrong compatibility
+RET-0078,OL-01765,Defective / DOA
+RET-0079,OL-01780,Changed mind
+RET-0080,OL-01782,Defective / DOA
+RET-0081,OL-01805,Changed mind
+RET-0082,OL-01821,Wrong compatibility
+RET-0083,OL-01863,Changed mind
+RET-0084,OL-01865,Changed mind
+RET-0085,OL-01886,Defective / DOA
+RET-0086,OL-01898,Defective / DOA
+RET-0087,OL-01911,Changed mind
+RET-0088,OL-01914,Changed mind
+RET-0089,OL-01924,Changed mind
+RET-0090,OL-01938,Defective / DOA
+RET-0091,OL-01981,Changed mind
+RET-0092,OL-01989,Changed mind
+RET-0093,OL-02042,Defective / DOA
+RET-0094,OL-02053,Wrong compatibility
+RET-0095,OL-02060,Changed mind
+RET-0096,OL-02066,Changed mind
+RET-0097,OL-02075,Wrong compatibility
+RET-0098,OL-02097,Changed mind
+RET-0099,OL-02112,Wrong compatibility
+RET-0100,OL-02142,Changed mind
+RET-0101,OL-02205,Defective / DOA
+RET-0102,OL-02282,Changed mind
+RET-0103,OL-02288,Shipping damage
+RET-0104,OL-02312,Defective / DOA
+RET-0105,OL-02329,Changed mind
+RET-0106,OL-02366,Changed mind
+RET-0107,OL-02368,Wrong compatibility
+RET-0108,OL-02379,Shipping damage
+RET-0109,OL-02389,Shipping damage
+RET-0110,OL-02413,Defective / DOA
+RET-0111,OL-02443,Wrong compatibility
+RET-0112,OL-02446,Defective / DOA
+RET-0113,OL-02495,Wrong compatibility
+RET-0114,OL-02521,Shipping damage
+RET-0115,OL-02527,Changed mind
+RET-0116,OL-02569,Changed mind
+RET-0117,OL-02598,Defective / DOA
+RET-0118,OL-02623,Changed mind
+RET-0119,OL-02637,Defective / DOA
+RET-0120,OL-02647,Wrong compatibility
+RET-0121,OL-02710,Changed mind
+RET-0122,OL-02711,Wrong compatibility
+RET-0123,OL-02726,Defective / DOA
+RET-0124,OL-02733,Shipping damage
+RET-0125,OL-02734,Defective / DOA
+RET-0126,OL-02738,Defective / DOA
+RET-0127,OL-02820,Changed mind
+RET-0128,OL-02845,Shipping damage
+RET-0129,OL-02860,Changed mind
+RET-0130,OL-02861,Changed mind
+RET-0131,OL-02871,Changed mind
+RET-0132,OL-02872,Changed mind
+RET-0133,OL-02888,Wrong compatibility
+RET-0134,OL-02913,Defective / DOA
+RET-0135,OL-02926,Wrong compatibility
+RET-0136,OL-02937,Wrong compatibility
+RET-0137,OL-02940,Defective / DOA
+RET-0138,OL-02945,Defective / DOA
+RET-0139,OL-02953,Changed mind
+RET-0140,OL-02963,Wrong compatibility
+RET-0141,OL-02977,Defective / DOA
+RET-0142,OL-02990,Defective / DOA
+RET-0143,OL-03024,Wrong compatibility
+RET-0144,OL-03034,Changed mind
+RET-0145,OL-03067,Changed mind
+RET-0146,OL-03083,Changed mind
+RET-0147,OL-03087,Changed mind
+RET-0148,OL-03128,Changed mind
+RET-0149,OL-03141,Wrong compatibility
+RET-0150,OL-03160,Shipping damage
+RET-0151,OL-03184,Changed mind
+RET-0152,OL-03263,Defective / DOA
+RET-0153,OL-03295,Changed mind
+RET-0154,OL-03326,Wrong compatibility
+RET-0155,OL-03330,Shipping damage
+RET-0156,OL-03331,Shipping damage
+RET-0157,OL-03358,Changed mind
+RET-0158,OL-03391,Wrong compatibility
+RET-0159,OL-03395,Defective / DOA
+RET-0160,OL-03399,Shipping damage
+RET-0161,OL-03409,Wrong compatibility
+RET-0162,OL-03410,Changed mind
+RET-0163,OL-03419,Defective / DOA
+RET-0164,OL-03453,Changed mind
+RET-0165,OL-03523,Defective / DOA
+RET-0166,OL-03546,Defective / DOA
+RET-0167,OL-03556,Changed mind
+RET-0168,OL-03591,Wrong compatibility
+RET-0169,OL-03661,Defective / DOA
+RET-0170,OL-03674,Wrong compatibility
+RET-0171,OL-03680,Shipping damage

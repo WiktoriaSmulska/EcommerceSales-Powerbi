@@ -1,0 +1,25 @@
+ProductID,ProductName,Category,Subcategory,Brand,UnitCost,ListPrice
+P001,AeroBook 14 Pro,Laptops & Tablets,Ultrabooks,NordTech,680.00,999.00
+P002,AeroBook 16 Studio,Laptops & Tablets,Ultrabooks,NordTech,920.00,1349.00
+P003,WorkMate 15 G4,Laptops & Tablets,Business Laptops,Krono,540.00,799.00
+P004,WorkMate 14 Lite,Laptops & Tablets,Business Laptops,Krono,430.00,649.00
+P005,SlateTab 11,Laptops & Tablets,Tablets,NordTech,260.00,419.00
+P006,SlateTab Mini,Laptops & Tablets,Tablets,Krono,185.00,299.00
+P007,QuietWave ANC,Audio,Wireless Headphones,SoundCorex,85.00,179.00
+P008,StudioBuds Pro,Audio,Wireless Headphones,SoundCorex,48.00,119.00
+P009,PulseBox Mini,Audio,Bluetooth Speakers,VibeAudio,32.00,79.00
+P010,PulseBox Home,Audio,Bluetooth Speakers,VibeAudio,72.00,159.00
+P011,ClearCast USB Mic,Audio,Microphones,SoundCorex,45.00,109.00
+P012,VoicePro Desk Mic,Audio,Microphones,VibeAudio,62.00,139.00
+P013,KeyCraft TKL Mech,Peripherals,Mechanical Keyboards,ClickLab,52.00,119.00
+P014,KeyCraft LowProfile,Peripherals,Mechanical Keyboards,ClickLab,64.00,139.00
+P015,GlidePro Wireless,Peripherals,Wireless Mice,ClickLab,28.00,69.00
+P016,ErgoVertical Mouse,Peripherals,Wireless Mice,Krono,34.00,79.00
+P017,SharpCam 1080p,Peripherals,Webcams,NordTech,26.00,59.00
+P018,SharpCam 4K HDR,Peripherals,Webcams,NordTech,58.00,129.00
+P019,ViewEdge 27 4K,Monitors & Docks,4K Monitors,OptiView,240.00,399.00
+P020,ViewEdge 32 Ultra,Monitors & Docks,4K Monitors,OptiView,360.00,589.00
+P021,ViewEdge 24 Office,Monitors & Docks,4K Monitors,Krono,145.00,249.00
+P022,DockOne 9-in-1,Monitors & Docks,USB-C Hubs,ClickLab,29.00,69.00
+P023,DockOne Dual HDMI,Monitors & Docks,USB-C Hubs,NordTech,44.00,99.00
+P024,TravelHub Compact,Monitors & Docks,USB-C Hubs,ClickLab,19.00,45.00

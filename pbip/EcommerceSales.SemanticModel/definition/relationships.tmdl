@@ -1,0 +1,11 @@
+relationship rel_sales_products
+	fromColumn: FactSales.ProductID
+	toColumn: DimProducts.ProductID
+
+relationship rel_sales_customers
+	fromColumn: FactSales.CustomerID
+	toColumn: DimCustomers.CustomerID
+
+relationship rel_sales_date
+	fromColumn: FactSales.OrderDate
+	toColumn: DimDate.Date

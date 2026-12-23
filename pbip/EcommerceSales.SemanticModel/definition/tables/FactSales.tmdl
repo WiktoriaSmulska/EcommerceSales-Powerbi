@@ -1,0 +1,212 @@
+table FactSales
+	lineageTag: f1000001-0000-0000-0000-000000000001
+
+	measure 'Total Revenue' = SUM(FactSales[NetSales])
+		formatString: €#,0
+		lineageTag: m1000001-0000-0000-0000-000000000001
+
+	measure 'Total Profit' = SUM(FactSales[Profit])
+		formatString: €#,0
+		lineageTag: m1000001-0000-0000-0000-000000000002
+
+	measure 'Profit Margin %' = DIVIDE([Total Profit], [Total Revenue])
+		formatString: 0.0%
+		lineageTag: m1000001-0000-0000-0000-000000000003
+
+	measure 'Total Orders' = DISTINCTCOUNT(FactSales[OrderID])
+		formatString: #,0
+		lineageTag: m1000001-0000-0000-0000-000000000004
+
+	measure 'Total Units Sold' = SUM(FactSales[Quantity])
+		formatString: #,0
+		lineageTag: m1000001-0000-0000-0000-000000000005
+
+	measure 'Gross Revenue (SUMX)' = SUMX(FactSales, FactSales[Quantity] * FactSales[UnitPrice])
+		formatString: €#,0
+		lineageTag: m1000001-0000-0000-0000-000000000006
+
+	measure 'Avg Order Value' = DIVIDE([Total Revenue], [Total Orders])
+		formatString: €#,0.00
+		lineageTag: m1000001-0000-0000-0000-000000000007
+
+	measure '% of Total Revenue' =
+		DIVIDE(
+			[Total Revenue],
+			CALCULATE([Total Revenue], ALL(DimProducts))
+		)
+		formatString: 0.0%
+		lineageTag: m1000001-0000-0000-0000-000000000008
+
+	measure 'Return Rate %' =
+		DIVIDE(
+			CALCULATE(COUNTROWS(FactSales), FactSales[IsReturned] = TRUE()),
+			COUNTROWS(FactSales)
+		)
+		formatString: 0.0%
+		lineageTag: m1000001-0000-0000-0000-000000000009
+
+	measure 'Revenue YTD' = TOTALYTD([Total Revenue], DimDate[Date])
+		formatString: €#,0
+		lineageTag: m1000001-0000-0000-0000-000000000010
+
+	measure 'Revenue PY' = CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DimDate[Date]))
+		formatString: €#,0
+		lineageTag: m1000001-0000-0000-0000-000000000011
+
+	measure 'Revenue YoY %' = DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: m1000001-0000-0000-0000-000000000012
+
+	column OrderLineID
+		dataType: string
+		isKey
+		lineageTag: f1000001-0000-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: OrderLineID
+
+	column OrderID
+		dataType: string
+		lineageTag: f1000001-0000-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: OrderID
+
+	column OrderDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: f1000001-0000-0000-0000-000000000004
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+	column ProductID
+		dataType: string
+		lineageTag: f1000001-0000-0000-0000-000000000005
+		summarizeBy: none
+		sourceColumn: ProductID
+
+	column CustomerID
+		dataType: string
+		lineageTag: f1000001-0000-0000-0000-000000000006
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column SalesChannel
+		dataType: string
+		lineageTag: f1000001-0000-0000-0000-000000000007
+		summarizeBy: none
+		sourceColumn: SalesChannel
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: f1000001-0000-0000-0000-000000000008
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	column UnitPrice
+		dataType: double
+		formatString: €#,0.00
+		lineageTag: f1000001-0000-0000-0000-000000000009
+		summarizeBy: none
+		sourceColumn: UnitPrice
+
+	column DiscountPct
+		dataType: double
+		formatString: 0.0%
+		lineageTag: f1000001-0000-0000-0000-000000000010
+		summarizeBy: none
+		sourceColumn: DiscountPct
+
+	column NetSales
+		dataType: double
+		formatString: €#,0.00
+		lineageTag: f1000001-0000-0000-0000-000000000011
+		summarizeBy: sum
+		sourceColumn: NetSales
+
+	column CostAmount
+		dataType: double
+		formatString: €#,0.00
+		lineageTag: f1000001-0000-0000-0000-000000000012
+		summarizeBy: sum
+		sourceColumn: CostAmount
+
+	column Profit
+		dataType: double
+		formatString: €#,0.00
+		lineageTag: f1000001-0000-0000-0000-000000000013
+		summarizeBy: sum
+		sourceColumn: Profit
+
+	column IsReturned
+		dataType: boolean
+		lineageTag: f1000001-0000-0000-0000-000000000014
+		summarizeBy: none
+		sourceColumn: IsReturned
+
+	partition FactSales = m
+		mode: import
+		source =
+			let
+				LoadOrders = (fileName as text) as table =>
+					let
+						Raw = Csv.Document(
+							File.Contents(DataFolderPath & "\raw\" & fileName),
+							[Delimiter = ",", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+						),
+						Promoted = Table.PromoteHeaders(Raw, [PromoteAllScalars = true])
+					in
+						Promoted,
+				Orders2024 = LoadOrders("orders_2024.csv"),
+				Orders2025 = LoadOrders("orders_2025.csv"),
+				AppendedOrders = Table.Combine({Orders2024, Orders2025}),
+				EmptyToNull = Table.ReplaceValue(AppendedOrders, "", null, Replacer.ReplaceValue, {"SalesChannel"}),
+				FilledChannel = Table.FillDown(EmptyToNull, {"SalesChannel"}),
+				Deduplicated = Table.Distinct(FilledChannel, {"OrderLineID"}),
+				ParseMixedDate = (txt as text) as date =>
+					if Text.Contains(txt, "/") then
+						Date.FromText(txt, [Format = "dd/MM/yyyy", Culture = "en-GB"])
+					else
+						Date.FromText(txt, [Format = "yyyy-MM-dd", Culture = "en-US"]),
+				CleanPriceText = (val as any) as number =>
+					let
+						txt = Text.Trim(Text.From(val)),
+						noCur = Text.Replace(Text.Replace(Text.Replace(txt, "EUR", ""), "€", ""), " ", ""),
+						normalized = Text.Replace(noCur, ",", ".")
+					in
+						Number.FromText(normalized, "en-US"),
+				ParsedDatesAndPrices = Table.TransformColumns(
+					Deduplicated,
+					{
+						{"OrderDate", ParseMixedDate, type date},
+						{"UnitPrice", CleanPriceText, type number}
+					}
+				),
+				TypedBase = Table.TransformColumnTypes(
+					ParsedDatesAndPrices,
+					{
+						{"OrderLineID", type text},
+						{"OrderID", type text},
+						{"ProductID", type text},
+						{"CustomerID", type text},
+						{"SalesChannel", type text},
+						{"Quantity", Int64.Type},
+						{"DiscountPct", type number}
+					},
+					"en-US"
+				),
+				MergedProducts = Table.NestedJoin(TypedBase, {"ProductID"}, DimProducts, {"ProductID"}, "Prod", JoinKind.LeftOuter),
+				ExpandedCost = Table.ExpandTableColumn(MergedProducts, "Prod", {"UnitCost"}, {"UnitCost"}),
+				ReturnsRaw = Csv.Document(
+					File.Contents(DataFolderPath & "\raw\returns.csv"),
+					[Delimiter = ",", Columns = 3, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				),
+				ReturnsTable = Table.PromoteHeaders(ReturnsRaw, [PromoteAllScalars = true]),
+				MergedReturns = Table.NestedJoin(ExpandedCost, {"OrderLineID"}, ReturnsTable, {"OrderLineID"}, "Ret", JoinKind.LeftOuter),
+				ExpandedReturn = Table.ExpandTableColumn(MergedReturns, "Ret", {"ReturnID"}, {"ReturnID"}),
+				AddedNetSales = Table.AddColumn(ExpandedReturn, "NetSales", each Number.Round([Quantity] * [UnitPrice] * (1 - [DiscountPct]), 2), type number),
+				AddedCostAmount = Table.AddColumn(AddedNetSales, "CostAmount", each Number.Round([Quantity] * [UnitCost], 2), type number),
+				AddedProfit = Table.AddColumn(AddedCostAmount, "Profit", each Number.Round([NetSales] - [CostAmount], 2), type number),
+				AddedIsReturned = Table.AddColumn(AddedProfit, "IsReturned", each [ReturnID] <> null, type logical),
+				CleanedColumns = Table.RemoveColumns(AddedIsReturned, {"UnitCost", "ReturnID"})
+			in
+				CleanedColumns

@@ -1,0 +1,421 @@
+CustomerID,CustomerSegment,Country,City,SignupDate
+C0001,SMB,Czechia,Prague,2023-10-15
+C0002,SMB,Poland,Warsaw,2022-11-26
+C0003,Consumer,Germany,BERLIN,2023-08-22
+C0004,Consumer,Poland,POZNAN,2023-07-13
+C0005,Consumer,Czechia,Ostrava,2023-08-26
+C0006,SMB,Germany,hamburg,2022-06-14
+C0007,SMB,Czechia,Prague,2024-04-27
+C0008,Corporate,Poland,Krakow,2024-04-20
+C0009,Consumer,Poland,  gdansk ,2024-05-05
+C0010,SMB,Germany,  berlin ,2023-02-11
+C0011,Consumer,Netherlands,Rotterdam,2024-01-22
+C0012,Corporate,France,Lille,2024-06-10
+C0013,Consumer,Germany,BERLIN,2023-09-10
+C0014,Corporate,France,Paris,2022-12-24
+C0015,SMB,Germany,Frankfurt,2024-06-17
+C0016,Consumer,Poland,Wroclaw,2023-11-29
+C0017,SMB,Czechia,Ostrava,2023-05-17
+C0018,Consumer,Germany,Munich,2024-07-17
+C0019,Consumer,Poland,poznan,2024-03-26
+C0020,Consumer,France,Paris,2022-08-05
+C0021,Consumer,France,LYON,2023-08-07
+C0022,Corporate,Netherlands,  utrecht ,2024-03-06
+C0023,Consumer,Poland,Gdansk,2024-12-26
+C0024,Consumer,Poland,KRAKOW,2023-11-21
+C0025,Corporate,Czechia,Brno,2024-08-26
+C0026,Consumer,Germany,munich,2022-12-04
+C0027,Consumer,Czechia,PRAGUE,2023-04-24
+C0028,SMB,France,Lyon,2024-07-28
+C0029,Consumer,Germany,Frankfurt,2022-06-24
+C0030,SMB,Czechia,Prague,2023-11-29
+C0031,Consumer,France,lyon,2024-11-07
+C0032,Corporate,Poland,warsaw,2023-11-22
+C0033,Consumer,Netherlands,AMSTERDAM,2023-01-04
+C0034,SMB,France,Lyon,2025-04-05
+C0035,Consumer,Germany,Munich,2023-04-27
+C0036,Corporate,Germany,Cologne,2024-03-25
+C0037,Corporate,Germany,Berlin,2024-02-20
+C0038,Corporate,Poland,Krakow,2022-11-09
+C0039,SMB,Poland,gdansk,2023-02-13
+C0040,Corporate,Poland,  gdansk ,2023-05-05
+C0041,Consumer,Poland,Poznan,2023-08-08
+C0042,SMB,Netherlands,Utrecht,2024-02-29
+C0043,Consumer,Germany,Hamburg,2024-12-11
+C0044,Consumer,Poland,KRAKOW,2022-07-14
+C0045,SMB,Germany,munich,2022-06-15
+C0046,Consumer,Poland,Warsaw,2022-08-04
+C0047,Consumer,France,Paris,2023-12-23
+C0048,Consumer,Czechia,Prague,2025-01-24
+C0049,SMB,Poland,GDANSK,2023-06-25
+C0050,Consumer,Poland,Gdansk,2024-09-19
+C0051,SMB,Germany,  berlin ,2022-12-19
+C0052,SMB,Poland,wroclaw,2023-01-10
+C0053,Consumer,Poland,Krakow,2023-03-15
+C0054,Consumer,Germany,Hamburg,2022-11-02
+C0055,Consumer,Germany,Cologne,2022-07-01
+C0056,Consumer,Netherlands,Amsterdam,2025-02-19
+C0057,Corporate,Germany,Frankfurt,2023-05-04
+C0058,Consumer,Germany,Frankfurt,2024-12-18
+C0059,SMB,Poland,Poznan,2025-02-21
+C0060,Consumer,Poland,Wroclaw,2022-09-28
+C0061,Consumer,Germany,Cologne,2024-03-04
+C0062,Consumer,Poland,Poznan,2023-04-19
+C0063,Consumer,Poland,Poznan,2023-06-16
+C0064,SMB,Poland,Warsaw,2023-09-25
+C0065,Consumer,Germany,Cologne,2022-08-21
+C0066,SMB,Germany,Frankfurt,2024-03-09
+C0067,SMB,Netherlands,Amsterdam,2024-03-05
+C0068,Consumer,Poland,gdansk,2024-02-05
+C0069,Consumer,Germany,Berlin,2022-12-22
+C0070,Consumer,Poland,Krakow,2023-02-27
+C0071,Corporate,Netherlands,Amsterdam,2024-06-26
+C0072,SMB,Poland,Gdansk,2024-02-10
+C0073,Consumer,Germany,Cologne,2024-02-04
+C0074,Corporate,Netherlands,Amsterdam,2023-03-03
+C0075,SMB,Poland,  warsaw ,2023-04-15
+C0076,Consumer,Poland,Poznan,2024-05-03
+C0077,Consumer,Poland,Wroclaw,2023-10-28
+C0078,Consumer,Netherlands,  amsterdam ,2024-10-15
+C0079,Consumer,France,Paris,2023-02-23
+C0080,Consumer,Czechia,Brno,2024-11-21
+C0081,Consumer,Germany,Frankfurt,2023-01-16
+C0082,Consumer,Poland,  krakow ,2024-06-26
+C0083,Consumer,Germany,Munich,2022-08-25
+C0084,Corporate,Poland,Warsaw,2023-08-05
+C0085,Consumer,Czechia,Ostrava,2024-09-10
+C0086,Consumer,Netherlands,UTRECHT,2023-09-28
+C0087,Corporate,France,Paris,2022-07-21
+C0088,SMB,Poland,Wroclaw,2024-09-21
+C0089,SMB,France,Lille,2023-11-29
+C0090,Consumer,Poland,Warsaw,2022-08-19
+C0091,Consumer,France,Paris,2024-12-29
+C0092,Consumer,Germany,Munich,2023-07-01
+C0093,Corporate,Germany,Hamburg,2023-12-24
+C0094,Consumer,Germany,Cologne,2024-04-09
+C0095,Corporate,Netherlands,Amsterdam,2023-11-17
+C0096,Consumer,Poland,Wroclaw,2024-11-06
+C0097,Consumer,Germany,Hamburg,2025-04-13
+C0098,Consumer,Poland,Poznan,2022-08-30
+C0099,Consumer,Czechia,prague,2023-07-09
+C0100,Corporate,Germany,  berlin ,2024-04-07
+C0101,SMB,Czechia,Ostrava,2024-02-06
+C0102,Consumer,Germany,Frankfurt,2024-01-27
+C0103,Consumer,Germany,Munich,2024-07-16
+C0104,SMB,Czechia,Prague,2024-02-07
+C0105,Consumer,Germany,Berlin,2023-08-05
+C0106,SMB,Germany,Cologne,2024-03-21
+C0107,SMB,Germany,Frankfurt,2025-04-12
+C0108,SMB,Germany,  munich ,2024-01-03
+C0109,Consumer,Germany,Cologne,2023-09-25
+C0110,SMB,Czechia,Prague,2023-03-29
+C0111,Corporate,Poland,Krakow,2022-10-28
+C0112,Consumer,Germany,  cologne ,2024-07-26
+C0113,Consumer,Germany,Munich,2022-06-12
+C0114,SMB,Netherlands,AMSTERDAM,2023-08-23
+C0115,Consumer,Poland,Poznan,2023-10-24
+C0116,Consumer,Netherlands,Amsterdam,2025-01-07
+C0117,SMB,Czechia,Ostrava,2024-11-23
+C0118,Consumer,Germany,Cologne,2024-11-30
+C0119,Corporate,Netherlands,Utrecht,2024-12-08
+C0120,SMB,Poland,Krakow,2023-12-20
+C0121,Consumer,France,Lille,2023-10-03
+C0122,SMB,Poland,Warsaw,2023-09-24
+C0123,Corporate,Poland,Wroclaw,2022-11-13
+C0124,Consumer,Poland,Krakow,2023-04-09
+C0125,Consumer,Czechia,Prague,2024-04-08
+C0126,Consumer,Germany,  frankfurt ,2024-10-08
+C0127,Corporate,Germany,Cologne,2022-07-11
+C0128,Consumer,France,Lille,2022-06-13
+C0129,SMB,Netherlands,  rotterdam ,2024-10-06
+C0130,SMB,Germany,  cologne ,2023-08-26
+C0131,Consumer,Germany,Hamburg,2022-07-30
+C0132,SMB,Germany,frankfurt,2025-01-13
+C0133,Consumer,Netherlands,Utrecht,2024-08-15
+C0134,Consumer,Germany,Berlin,2024-10-25
+C0135,Consumer,Poland,GDANSK,2023-11-15
+C0136,Consumer,Germany,munich,2024-04-22
+C0137,Consumer,France,LYON,2024-10-11
+C0138,Consumer,Poland,Warsaw,2022-09-15
+C0139,Consumer,Netherlands,Rotterdam,2022-10-19
+C0140,Consumer,France,Lille,2022-08-03
+C0141,SMB,Netherlands,Amsterdam,2023-04-09
+C0142,SMB,Poland,Gdansk,2023-08-21
+C0143,SMB,Germany,  hamburg ,2023-05-10
+C0144,SMB,Germany,Berlin,2023-05-02
+C0145,Consumer,Netherlands,Amsterdam,2024-02-29
+C0146,Consumer,Germany,Frankfurt,2023-07-12
+C0147,Consumer,Poland,Krakow,2024-02-08
+C0148,SMB,France,Lille,2022-08-24
+C0149,SMB,Germany,Frankfurt,2022-10-20
+C0150,Consumer,Germany,Hamburg,2024-10-08
+C0151,Consumer,France,Paris,2024-06-11
+C0152,SMB,Czechia,Brno,2024-11-08
+C0153,Corporate,Poland,poznan,2023-12-06
+C0154,SMB,Germany,Cologne,2025-01-08
+C0155,Consumer,Germany,  cologne ,2023-10-16
+C0156,Consumer,France,Paris,2024-12-10
+C0157,Consumer,Poland,Gdansk,2024-07-16
+C0158,Corporate,Poland,gdansk,2023-06-08
+C0159,SMB,Germany,HAMBURG,2024-04-28
+C0160,SMB,Poland,Poznan,2023-12-18
+C0161,Corporate,Germany,  cologne ,2022-11-23
+C0162,Consumer,Poland,Gdansk,2023-10-06
+C0163,SMB,Czechia,Ostrava,2024-12-04
+C0164,Consumer,France,PARIS,2024-09-06
+C0165,SMB,Czechia,Brno,2024-06-25
+C0166,Consumer,Germany,Cologne,2024-04-08
+C0167,Consumer,Germany,Frankfurt,2023-10-28
+C0168,Consumer,Poland,  krakow ,2023-06-15
+C0169,Consumer,Poland,GDANSK,2024-01-01
+C0170,Consumer,Netherlands,  amsterdam ,2024-06-09
+C0171,SMB,Poland,Warsaw,2023-02-15
+C0172,Consumer,Poland,Warsaw,2023-02-14
+C0173,Consumer,Czechia,Brno,2022-06-26
+C0174,Consumer,Germany,Frankfurt,2024-04-28
+C0175,Consumer,Poland,Warsaw,2025-02-03
+C0176,Consumer,Poland,Warsaw,2022-10-30
+C0177,Consumer,Germany,BERLIN,2024-02-13
+C0178,Consumer,Poland,Krakow,2024-09-30
+C0179,Consumer,Germany,Cologne,2024-07-19
+C0180,Consumer,Germany,Frankfurt,2024-10-26
+C0181,Consumer,Poland,Poznan,2022-12-21
+C0182,SMB,Netherlands,Amsterdam,2023-11-24
+C0183,Consumer,Czechia,Prague,2022-11-01
+C0184,Consumer,Poland,gdansk,2025-01-18
+C0185,Consumer,Poland,Krakow,2024-01-01
+C0186,Consumer,Czechia,Brno,2023-09-22
+C0187,SMB,Netherlands,Utrecht,2023-07-11
+C0188,Consumer,Germany,Cologne,2023-04-02
+C0189,Consumer,Netherlands,Amsterdam,2023-05-06
+C0190,SMB,France,  lille ,2024-01-13
+C0191,SMB,Germany,Frankfurt,2024-09-02
+C0192,Consumer,Netherlands,Utrecht,2024-11-13
+C0193,Corporate,Poland,Warsaw,2024-03-22
+C0194,Consumer,Germany,  berlin ,2022-07-13
+C0195,SMB,Netherlands,Utrecht,2022-08-22
+C0196,Consumer,France,  paris ,2024-11-22
+C0197,Corporate,Netherlands,  amsterdam ,2024-11-09
+C0198,Corporate,Czechia,Brno,2025-01-18
+C0199,Consumer,Germany,Hamburg,2023-01-01
+C0200,Consumer,France,Lyon,2025-03-11
+C0201,SMB,Poland,Gdansk,2022-08-15
+C0202,Consumer,Germany,  hamburg ,2023-01-24
+C0203,Corporate,Netherlands,Rotterdam,2022-06-03
+C0204,Consumer,Czechia,Ostrava,2022-09-20
+C0205,SMB,Poland,  wroclaw ,2025-03-17
+C0206,Consumer,Czechia,prague,2023-02-24
+C0207,Corporate,Netherlands,Rotterdam,2025-02-17
+C0208,SMB,Poland,Poznan,2023-04-21
+C0209,Consumer,Poland,WARSAW,2022-12-08
+C0210,Consumer,Poland,Warsaw,2023-01-27
+C0211,Consumer,Czechia,Prague,2024-01-19
+C0212,Consumer,Germany,Hamburg,2025-02-13
+C0213,Consumer,Netherlands,Amsterdam,2023-03-24
+C0214,Consumer,Germany,Cologne,2023-03-07
+C0215,SMB,France,  lyon ,2024-09-27
+C0216,Consumer,Poland,POZNAN,2022-06-06
+C0217,SMB,Poland,Wroclaw,2025-02-27
+C0218,Consumer,France,LYON,2024-05-07
+C0219,Consumer,Poland,Poznan,2024-03-21
+C0220,Consumer,France,Lille,2024-07-24
+C0221,Consumer,Poland,GDANSK,2025-01-24
+C0222,Consumer,Czechia,Brno,2023-04-08
+C0223,Consumer,Germany,berlin,2024-04-10
+C0224,Consumer,France,Lyon,2024-12-22
+C0225,Consumer,Poland,krakow,2023-04-13
+C0226,Consumer,Poland,Wroclaw,2024-08-23
+C0227,Corporate,Czechia,Brno,2024-07-18
+C0228,SMB,Netherlands,Utrecht,2025-02-24
+C0229,SMB,France,Paris,2023-09-24
+C0230,Corporate,Czechia,brno,2022-12-03
+C0231,SMB,Germany,Berlin,2022-12-23
+C0232,Corporate,Germany,Hamburg,2022-09-03
+C0233,Consumer,Poland,WARSAW,2024-07-07
+C0234,Consumer,Germany,munich,2023-06-04
+C0235,SMB,Poland,Warsaw,2024-07-23
+C0236,Consumer,Germany,Munich,2023-03-21
+C0237,Consumer,Poland,Wroclaw,2022-06-20
+C0238,Corporate,Netherlands,Rotterdam,2023-04-20
+C0239,Corporate,Poland,Wroclaw,2024-02-03
+C0240,SMB,Czechia,Brno,2024-12-22
+C0241,Corporate,France,PARIS,2025-02-14
+C0242,Consumer,Poland,GDANSK,2024-01-27
+C0243,Consumer,Netherlands,Rotterdam,2024-08-19
+C0244,Corporate,Poland,poznan,2022-09-09
+C0245,Consumer,Netherlands,Utrecht,2024-01-08
+C0246,SMB,France,Paris,2024-05-22
+C0247,SMB,Poland,Krakow,2023-03-08
+C0248,SMB,Czechia,Ostrava,2024-02-23
+C0249,Consumer,France,Paris,2023-02-25
+C0250,Consumer,Poland,Wroclaw,2024-09-28
+C0251,SMB,Poland,Krakow,2024-06-19
+C0252,SMB,Germany,Hamburg,2023-11-09
+C0253,Corporate,Netherlands,Rotterdam,2024-01-26
+C0254,SMB,Czechia,  brno ,2025-01-15
+C0255,SMB,Netherlands,Amsterdam,2023-09-06
+C0256,SMB,France,Lille,2024-08-22
+C0257,Consumer,Netherlands,Utrecht,2024-08-17
+C0258,Consumer,Poland,Poznan,2024-06-24
+C0259,Consumer,Czechia,Ostrava,2024-07-20
+C0260,Consumer,France,lyon,2023-09-22
+C0261,Corporate,Germany,Cologne,2024-04-02
+C0262,SMB,Netherlands,Amsterdam,2025-01-06
+C0263,SMB,Netherlands,Rotterdam,2023-01-25
+C0264,Consumer,Poland,warsaw,2025-03-05
+C0265,Corporate,Poland,krakow,2023-03-05
+C0266,SMB,Germany,hamburg,2024-10-06
+C0267,Corporate,Germany,munich,2022-12-20
+C0268,Consumer,France,Lille,2023-12-25
+C0269,Consumer,Poland,Wroclaw,2024-11-27
+C0270,Consumer,Netherlands,Rotterdam,2024-06-22
+C0271,Consumer,Germany,Hamburg,2023-12-18
+C0272,Corporate,Poland,Warsaw,2024-12-18
+C0273,SMB,Poland,Krakow,2022-07-14
+C0274,Consumer,Poland,wroclaw,2023-02-13
+C0275,Consumer,France,Paris,2023-07-30
+C0276,Consumer,Germany,  munich ,2023-03-30
+C0277,Consumer,France,Lille,2023-03-24
+C0278,Consumer,Netherlands,utrecht,2023-05-24
+C0279,Consumer,Poland,Warsaw,2024-06-03
+C0280,SMB,France,Paris,2022-07-03
+C0281,Consumer,Poland,Warsaw,2024-10-10
+C0282,Consumer,Germany,  berlin ,2024-06-11
+C0283,Consumer,Germany,Berlin,2023-08-28
+C0284,SMB,Netherlands,  amsterdam ,2024-02-08
+C0285,Consumer,Germany,Berlin,2025-02-05
+C0286,SMB,France,Lyon,2025-03-01
+C0287,Consumer,Czechia,Brno,2022-11-13
+C0288,Consumer,Poland,Krakow,2023-12-16
+C0289,Consumer,Czechia,Ostrava,2024-03-27
+C0290,Consumer,Germany,COLOGNE,2024-12-16
+C0291,Consumer,Germany,  frankfurt ,2023-01-21
+C0292,Corporate,France,Lille,2023-08-15
+C0293,Consumer,Germany,Munich,2024-12-15
+C0294,Consumer,Germany,BERLIN,2024-03-02
+C0295,Corporate,Czechia,Brno,2025-01-27
+C0296,Consumer,Poland,  warsaw ,2022-12-15
+C0297,SMB,Czechia,Brno,2022-10-01
+C0298,Consumer,Germany,Cologne,2023-02-06
+C0299,Corporate,Germany,Frankfurt,2022-09-14
+C0300,Consumer,Netherlands,  utrecht ,2022-12-30
+C0301,Consumer,Germany,Munich,2025-02-12
+C0302,Consumer,Poland,Warsaw,2024-06-22
+C0303,Consumer,Poland,Wroclaw,2024-10-26
+C0304,SMB,France,Lille,2022-07-24
+C0305,Consumer,Germany,Hamburg,2023-12-12
+C0306,Corporate,Czechia,Brno,2024-05-19
+C0307,Consumer,Poland,krakow,2024-08-29
+C0308,Consumer,Poland,warsaw,2023-08-15
+C0309,Consumer,Germany,frankfurt,2024-06-27
+C0310,SMB,Poland,wroclaw,2022-11-21
+C0311,Consumer,France,Paris,2022-09-10
+C0312,Consumer,Czechia,Brno,2024-10-16
+C0313,Consumer,Germany,Frankfurt,2023-08-16
+C0314,Consumer,Czechia,Prague,2023-01-14
+C0315,Consumer,Poland,poznan,2024-02-22
+C0316,Corporate,Poland,Gdansk,2022-09-21
+C0317,Corporate,Poland,Wroclaw,2023-03-09
+C0318,Consumer,France,Lyon,2022-06-16
+C0319,Consumer,Germany,FRANKFURT,2024-07-18
+C0320,Consumer,Germany,Munich,2024-05-26
+C0321,Consumer,Poland,Warsaw,2024-12-28
+C0322,Consumer,Netherlands,Rotterdam,2024-09-06
+C0323,Consumer,Czechia,Brno,2024-09-07
+C0324,Consumer,Poland,Wroclaw,2024-12-29
+C0325,Consumer,France,  lyon ,2023-01-03
+C0326,Consumer,Poland,Poznan,2022-11-09
+C0327,SMB,Germany,hamburg,2023-08-28
+C0328,Consumer,Poland,  krakow ,2023-01-20
+C0329,Corporate,Germany,Munich,2024-05-16
+C0330,Consumer,Germany,Munich,2023-03-27
+C0331,SMB,Poland,  krakow ,2022-11-02
+C0332,Consumer,Poland,Gdansk,2024-12-06
+C0333,SMB,Czechia,Ostrava,2024-03-23
+C0334,Consumer,France,Lille,2024-11-17
+C0335,SMB,Poland,Gdansk,2023-12-15
+C0336,Consumer,Germany,Hamburg,2024-02-26
+C0337,Consumer,Germany,Berlin,2024-01-09
+C0338,SMB,Poland,  warsaw ,2025-04-04
+C0339,Consumer,Germany,Cologne,2022-08-24
+C0340,SMB,Germany,Cologne,2024-03-20
+C0341,Consumer,Germany,Cologne,2022-10-05
+C0342,Corporate,Germany,Hamburg,2022-11-20
+C0343,Consumer,Germany,Munich,2024-11-13
+C0344,Consumer,Netherlands,Utrecht,2023-04-22
+C0345,Consumer,Germany,  hamburg ,2024-04-23
+C0346,SMB,Czechia,  prague ,2024-04-16
+C0347,Consumer,Poland,Warsaw,2024-07-31
+C0348,Corporate,Poland,Poznan,2024-04-13
+C0349,Corporate,Poland,Krakow,2024-02-26
+C0350,SMB,Netherlands,Utrecht,2023-02-20
+C0351,Consumer,Germany,Berlin,2024-07-11
+C0352,SMB,Czechia,Brno,2022-12-09
+C0353,Consumer,Czechia,  brno ,2022-07-08
+C0354,Corporate,Germany,Munich,2024-04-30
+C0355,Consumer,Netherlands,Rotterdam,2023-03-09
+C0356,SMB,Poland,Wroclaw,2022-12-25
+C0357,SMB,Germany,  cologne ,2022-08-17
+C0358,Consumer,Czechia,Ostrava,2024-07-11
+C0359,SMB,Poland,Krakow,2023-05-06
+C0360,Consumer,Czechia,Prague,2023-09-30
+C0361,Consumer,Netherlands,Utrecht,2024-12-06
+C0362,Consumer,Poland,krakow,2025-01-16
+C0363,Consumer,Netherlands,Amsterdam,2024-11-19
+C0364,SMB,Germany,Hamburg,2025-03-26
+C0365,SMB,Germany,Munich,2023-03-11
+C0366,SMB,France,Paris,2024-06-30
+C0367,SMB,Germany,Berlin,2023-02-11
+C0368,Consumer,Poland,Krakow,2023-03-29
+C0369,Corporate,France,Paris,2023-08-29
+C0370,Corporate,France,Lyon,2024-09-27
+C0371,Consumer,Poland,  poznan ,2024-07-30
+C0372,Consumer,Netherlands,Rotterdam,2024-03-14
+C0373,SMB,Netherlands,UTRECHT,2023-03-27
+C0374,Corporate,Poland,Wroclaw,2025-01-23
+C0375,SMB,Czechia,Prague,2025-01-16
+C0376,Corporate,Germany,Berlin,2022-07-09
+C0377,Consumer,Poland,  krakow ,2024-10-14
+C0378,Consumer,Poland,Wroclaw,2023-02-05
+C0379,SMB,Poland,  gdansk ,2024-12-23
+C0380,SMB,Poland,Gdansk,2022-07-04
+C0381,Consumer,Czechia,Ostrava,2023-03-22
+C0382,SMB,Poland,Warsaw,2023-10-06
+C0383,SMB,Germany,  munich ,2022-11-23
+C0384,Consumer,Germany,HAMBURG,2025-04-05
+C0385,Consumer,France,Lille,2024-08-08
+C0386,SMB,France,Paris,2024-07-04
+C0387,Consumer,Poland,Warsaw,2022-10-17
+C0388,SMB,Germany,Berlin,2024-04-11
+C0389,Consumer,Poland,Wroclaw,2023-05-25
+C0390,Consumer,France,Lille,2025-02-05
+C0391,Consumer,Czechia,Prague,2024-12-24
+C0392,Consumer,Poland,Krakow,2023-07-14
+C0393,Corporate,France,Lyon,2024-08-24
+C0394,Consumer,Netherlands,Utrecht,2022-08-14
+C0395,Consumer,Czechia,  prague ,2022-09-06
+C0396,Consumer,France,  lyon ,2024-06-23
+C0397,SMB,Germany,  frankfurt ,2024-07-31
+C0398,Consumer,Poland,Krakow,2025-03-15
+C0399,Consumer,Germany,Cologne,2022-11-17
+C0400,Consumer,Czechia,Prague,2023-06-05
+C0401,Consumer,Germany,Hamburg,2024-04-02
+C0402,Consumer,Czechia,Brno,2024-10-20
+C0403,Consumer,Poland,Gdansk,2022-08-26
+C0404,SMB,Czechia,BRNO,2024-11-07
+C0405,Consumer,Poland,Warsaw,2024-09-09
+C0406,Corporate,Germany,  munich ,2023-03-20
+C0407,SMB,France,Lille,2022-08-11
+C0408,SMB,Poland,Krakow,2024-06-20
+C0409,Consumer,Germany,Cologne,2023-04-11
+C0410,Consumer,Czechia,brno,2022-11-05
+C0411,Consumer,Germany,cologne,2024-03-05
+C0412,Corporate,Czechia,Prague,2022-07-24
+C0413,Consumer,Czechia,BRNO,2023-01-28
+C0414,SMB,Poland,WROCLAW,2023-08-14
+C0415,SMB,Netherlands,Rotterdam,2025-03-02
+C0416,Corporate,Poland,krakow,2024-12-12
+C0417,Corporate,Poland,  gdansk ,2024-03-16
+C0418,Consumer,Czechia,Ostrava,2024-01-16
+C0419,SMB,Netherlands,Amsterdam,2023-05-23
+C0420,Consumer,France,LILLE,2023-07-17

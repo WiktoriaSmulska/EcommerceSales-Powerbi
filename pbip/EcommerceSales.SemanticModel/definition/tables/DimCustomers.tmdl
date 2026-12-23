@@ -1,0 +1,61 @@
+table DimCustomers
+	lineageTag: d3000001-0000-0000-0000-000000000001
+
+	column CustomerID
+		dataType: string
+		isKey
+		lineageTag: d3000001-0000-0000-0000-000000000002
+		summarizeBy: none
+		sourceColumn: CustomerID
+
+	column CustomerSegment
+		dataType: string
+		lineageTag: d3000001-0000-0000-0000-000000000003
+		summarizeBy: none
+		sourceColumn: CustomerSegment
+
+	column Country
+		dataType: string
+		lineageTag: d3000001-0000-0000-0000-000000000004
+		summarizeBy: none
+		sourceColumn: Country
+
+	column City
+		dataType: string
+		lineageTag: d3000001-0000-0000-0000-000000000005
+		summarizeBy: none
+		sourceColumn: City
+
+	column SignupDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d3000001-0000-0000-0000-000000000006
+		summarizeBy: none
+		sourceColumn: SignupDate
+
+	partition DimCustomers = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(
+					File.Contents(DataFolderPath & "\raw\customers_raw.csv"),
+					[Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+				),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				CleanedCity = Table.TransformColumns(
+					PromotedHeaders,
+					{{"City", each Text.Proper(Text.Trim(_)), type text}}
+				),
+				Typed = Table.TransformColumnTypes(
+					CleanedCity,
+					{
+						{"CustomerID", type text},
+						{"CustomerSegment", type text},
+						{"Country", type text},
+						{"City", type text},
+						{"SignupDate", type date}
+					},
+					"en-US"
+				)
+			in
+				Typed

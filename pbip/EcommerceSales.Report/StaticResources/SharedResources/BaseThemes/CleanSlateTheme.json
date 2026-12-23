@@ -1,0 +1,17 @@
+{
+  "name": "CleanSlatePortfolio",
+  "dataColors": [
+    "#1E3A5F",
+    "#3B82F6",
+    "#0D9488",
+    "#F59E0B",
+    "#64748B",
+    "#E11D48"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A5F",
+  "good": "#0D9488",
+  "neutral": "#F59E0B",
+  "bad": "#E11D48"
+}

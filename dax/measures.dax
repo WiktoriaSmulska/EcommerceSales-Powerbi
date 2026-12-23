@@ -1,0 +1,52 @@
+// ==========================================================
+// Business DAX Measures — E-Commerce Sales Star Schema
+// ==========================================================
+
+// 1. Core Aggregations
+Total Revenue =
+SUM(FactSales[NetSales])
+
+Total Profit =
+SUM(FactSales[Profit])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Revenue])
+
+Total Orders =
+DISTINCTCOUNT(FactSales[OrderID])
+
+Total Units Sold =
+SUM(FactSales[Quantity])
+
+// 2. Iterator & Basket Metrics
+Gross Revenue (SUMX) =
+SUMX(FactSales, FactSales[Quantity] * FactSales[UnitPrice])
+
+Avg Order Value =
+DIVIDE([Total Revenue], [Total Orders])
+
+// 3. Filter Context & Share of Total
+% of Total Revenue =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(DimProducts))
+)
+
+Return Rate % =
+DIVIDE(
+    CALCULATE(COUNTROWS(FactSales), FactSales[IsReturned] = TRUE()),
+    COUNTROWS(FactSales)
+)
+
+// 4. Time Intelligence
+Revenue YTD =
+TOTALYTD([Total Revenue], DimDate[Date])
+
+Revenue PY =
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR(DimDate[Date])
+)
+
+Revenue YoY % =
+DIVIDE([Total Revenue] - [Revenue PY], [Revenue PY])
